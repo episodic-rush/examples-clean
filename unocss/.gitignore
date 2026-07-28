@@ -1,0 +1,8 @@
+node_modules
+
+/.cache
+/build
+.env
+
+# UnoCSS generated css file
+/app/styles/uno.css
